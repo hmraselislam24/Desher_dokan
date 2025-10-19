@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Desher Dokan" data-bn="দেশের দোকান">দেশের দোকান</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lib/bootstrap-5.3.3-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="lib/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <div id="loader-overlay">
+        <div class="loader-content">
+            <img src="image/deshr dk -3-01.png" alt="লোগো" style="width:80px;">
+            <div class="shopping-loader"></div>
+            <p data-en="Loading your shopping experience..." data-bn="আপনার শপিং অভিজ্ঞতা লোড হচ্ছে...">আপনার শপিং অভিজ্ঞতা লোড হচ্ছে...</p>
+        </div>
+    </div>
+
+    <!-- হেডার সেকশন -->
+    <header
+        style="position: sticky; top: 0;  z-index: 999;  box-shadow: 0 0px 1px 3px rgba(0, 0, 0, 0.12); padding: 4px 10px;"
+        class="header_item bg-white">
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container-fluid">
+                <!-- ব্র্যান্ড ও বিক্রেতা বাটন -->
+                <div class="navbar-brand-group">
+                    <a style="color: #0d1152;" class="navbar-brand fw-semibold m-0" href="#">
+                        <img src="image/deshr dk -3-01.png" alt="লোগো" style="height: auto;width: 130px;">
+                    </a>
+                </div>
+                <!-- ছোট ডিভাইসের জন্য টগল বাটন -->
+                <button class="btn glow-button  top-0 ms-auto start-0 m-2 m-md-3 z-3 d-lg-none" type="button"
+                    data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+                    ☰
+                </button>
+                <!-- ডেস্কটপ মেনু -->
+                <div class="collapse navbar-collapse d-none d-lg-block" id="navbarText">
+                    <ul style="margin-left: 120px;" class="navbar-nav  mb-2 mb-lg-0 fw-semibold  ">
+                        <li class="nav-item"><a class="nav-link" href="#home"
+                            data-en="Home" data-bn="হোম">হোম</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about"
+                            data-en="Our Shop" data-bn="আমাদের দোকান">আমাদের দোকান</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#service"
+                            data-en="About Us" data-bn="আমাদের সম্পর্কে">আমাদের সম্পর্কে</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact"
+                            data-en="Contact" data-bn="যোগাযোগ">যোগাযোগ</a></li>
+                    </ul>
+                    <div style="margin-left: 137px;"
+                        class="d-flex justify-content-center align-items-center d-none d-lg-block ">
+                        <div class="">
+                            <form class="search-box" onsubmit="return false;">
+                                <input type="text" class="search-input"
+                                    data-en="Search products..." data-bn="পণ্য খুঁজুন..." placeholder="পণ্য খুঁজুন...">
+                                <button type="submit" class="search-button"
+                                    data-en="Search" data-bn="খুঁজুন">খুঁজুন</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class=" ms-auto">
+                        <button class="sellar_btn">
+                            <a href="#" data-en="Become a Seller" data-bn="বিক্রেতা হন">বিক্রেতা হন</a>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- অফক্যানভাস মেনু -->
+        <div class="offcanvas offcanvas-start custom-offcanvas" tabindex="-1" id="offcanvasMenu"
+            aria-labelledby="offcanvasMenuLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasMenuLabel"
+                    data-en="Menu" data-bn="মেনু">মেনু</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                    aria-label="বন্ধ করুন"></button>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="navbar-nav justify-content-start flex-grow-1 pe-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home"
+                            data-en="Home" data-bn="হোম">হোম</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about"
+                            data-en="Our Shop" data-bn="আমাদের দোকান">আমাদের দোকান</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#service"
+                            data-en="About Us" data-bn="আমাদের সম্পর্কে">আমাদের সম্পর্কে</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact"
+                            data-en="Contact" data-bn="যোগাযোগ">যোগাযোগ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- সাবহেডার -->
+    <nav class="subheader py-1">
+        <div class="container-fluid d-flex align-items-center">
+            <!-- হ্যামবার্গার -->
+            <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#subheaderOffcanvas" aria-controls="subheaderOffcanvas">
+                <span class="me-1">&#9776;</span>
+                <span data-en="All" data-bn="সব">সব</span>
+            </button>
+            <!-- মেনু -->
+            <ul class="nav flex-row " style="font-size: 13px;">
+                <li class="nav-item"><a class="nav-link" href="#"
+                    data-en="Today's Offer" data-bn="আজকের অফার">আজকের অফার</a></li>
+                <li class="nav-item"><a class="nav-link" href="#"
+                    data-en="Shop Complaints" data-bn="দোকান সম্পর্কে অভিযোগ">দোকান সম্পর্কে অভিযোগ</a></li>
+                <li class="nav-item"><a class="nav-link" href="#"
+                    data-en="Customer Service" data-bn="কাস্টমার সার্ভিস">কাস্টমার সার্ভিস</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- সাবহেডার অফক্যানভাস মেনু -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="subheaderOffcanvas"
+        aria-labelledby="subheaderOffcanvasLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="subheaderOffcanvasLabel"
+                data-en="All Our Shops" data-bn="আমাদের সকল দোকান">আমাদের সকল দোকান</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="বন্ধ করুন"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="list-group">
+                <li class="list-group-item"><a class="nav-link" href="#"
+                    data-en="Electronics Shop" data-bn="ইলেকট্রনিক্স দোকান">ইলেকট্রনিক্স দোকান</a></li>
+                <li class="list-group-item"><a class="nav-link" href="#"
+                    data-en="Shoe Shop" data-bn="জুতার দোকান">জুতার দোকান</a></li>
+                <li class="list-group-item"><a class="nav-link" href="#"
+                    data-en="Cosmetics Shop" data-bn="কসমেটিক্স দোকান">কসমেটিক্স দোকান</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ব্যানার সেকশন -->
+    <section class="z-index-2">
+        <div class="container mt-4">
+            <div id="carouselExampleIndicators" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="image/Untitled-2-01.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/Untitled-2-01.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/Untitled-2-01.jpg" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden" data-en="Previous" data-bn="পূর্ববর্তী">পূর্ববর্তী</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden" data-en="Next" data-bn="পরবর্তী">পরবর্তী</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- হেডলাইন সেকশন -->
+    <section>
+        <div class="container mt-4 ">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2 class="text-center fw-bold" style="color: var(--primary-green);"
+                        data-en="Our Electronics Shops"
+                        data-bn="আমাদের ইলেকট্রনিক্স দোকানসমূহ">আমাদের ইলেকট্রনিক্স দোকানসমূহ</h2>
+                    <p class="text-center"
+                        data-en="Discover our best shops with quality products and excellent service."
+                        data-bn="আমাদের সেরা দোকানগুলো আবিষ্কার করুন, যেখানে মানসম্মত পণ্য ও চমৎকার সেবা পাবেন।">
+                        আমাদের সেরা দোকানগুলো আবিষ্কার করুন, যেখানে মানসম্মত পণ্য ও চমৎকার সেবা পাবেন।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ক্লায়েন্ট সেকশন ১ (ইলেকট্রনিক্স) -->
+    <section class="container mt-4">
+        <div class="row g-3">
+            <!-- ফাহিম মোবাইল এন্ড ইলেকট্রনিক -->
+            <div class="col-md-3 col-6">
+                <div class="card ">
+                    <div style="font-size: 13px;" class="border border-2 p-3">
+                        <img class="text-center align-items-center w-100" src="image/damo image.jpg" alt="ছবি">
+                        <h1 class="fs-5 mt-3 fw-semibold"
+                            data-en="Fahim Mobile & Electronics"
+                            data-bn="ফাহিম মোবাইল এন্ড ইলেকট্রনিক">ফাহিম মোবাইল এন্ড ইলেকট্রনিক</h1>
+                        <h5 class="fs-6"
+                            data-en="Our Services:"
+                            data-bn="আমাদের সেবা সমূহ:">আমাদের সেবা সমূহ:</h5>
+                        <div style="width: auto; height: 2px; background-color: #0d1152; margin-bottom: 2px;"></div>
+                        <ul class="list-group list-group-flush mb-4">
+                            <li class="list-group-item"
+                                data-en="Charger, Headphone, Power Bank and all accessories"
+                                data-bn="চার্জার, হেডফোন, পাওয়ার ব্যাংকসহ সকল এক্সেসরিজ">চার্জার, হেডফোন, পাওয়ার ব্যাংকসহ সকল এক্সেসরিজ</li>
+                            <li class="list-group-item"
+                                data-en="Electronic device sales"
+                                data-bn="ইলেকট্রনিক যন্ত্রাংশ বিক্রয়">ইলেকট্রনিক যন্ত্রাংশ বিক্রয়</li>
+                            <li class="list-group-item"
+                                data-en="Fast and reliable customer support"
+                                data-bn="দ্রুত ও নির্ভরযোগ্য কাস্টমার সাপোর্ট">দ্রুত ও নির্ভরযোগ্য কাস্টমার সাপোর্ট</li>
+                        </ul>
+                        <div class="d-flex justify-content-center align-items-center">
+                            <a class="text-white text-decoration-none w-100" href="fahim-electric/fahim_elc.html">
+                                <button class="btn btn-primary w-100 btn-animate"
+                                    data-en="Visit Store"
+                                    data-bn="দোকানে যান">দোকানে যান</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="card ">
+                    <div style="font-size: 13px;" class="border border-2 p-3">
+                        <img class="text-center align-items-center w-100" src="image/damo image.jpg" alt="ছবি">
+                        <h1 class="fs-5 mt-3 fw-semibold"
+                            data-en="Fahim Mobile & Electronics"
+                            data-bn="ফাহিম মোবাইল এন্ড ইলেকট্রনিক">ফাহিম মোবাইল এন্ড ইলেকট্রনিক</h1>
+                        <h5 class="fs-6"
+                            data-en="Our Services:"
+                            data-bn="আমাদের সেবা সমূহ:">আমাদের সেবা সমূহ:</h5>
+                        <div style="width: auto; height: 2px; background-color: #0d1152; margin-bottom: 2px;"></div>
+                        <ul class="list-group list-group-flush mb-4">
+                            <li class="list-group-item"
+                                data-en="Charger, Headphone, Power Bank and all accessories"
+                                data-bn="চার্জার, হেডফোন, পাওয়ার ব্যাংকসহ সকল এক্সেসরিজ">চার্জার, হেডফোন, পাওয়ার ব্যাংকসহ সকল এক্সেসরিজ</li>
+                            <li class="list-group-item"
+                                data-en="Electronic device sales"
+                                data-bn="ইলেকট্রনিক যন্ত্রাংশ বিক্রয়">ইলেকট্রনিক যন্ত্রাংশ বিক্রয়</li>
+                            <li class="list-group-item"
+                                data-en="Fast and reliable customer support"
+                                data-bn="দ্রুত ও নির্ভরযোগ্য কাস্টমার সাপোর্ট">দ্রুত ও নির্ভরযোগ্য কাস্টমার সাপোর্ট</li>
+                        </ul>
+                        <div class="d-flex justify-content-center align-items-center">
+                            <a class="text-white text-decoration-none w-100" href="fahim_elc.html">
+                                <button class="btn btn-primary w-100 btn-animate"
+                                    data-en="Visit Store"
+                                    data-bn="দোকানে যান">দোকানে যান</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="card ">
+                    <div style="font-size: 13px;" class="border border-2 p-3">
+                        <img class="text-center align-items-center w-100" src="image/damo image.jpg" alt="ছবি">
+                        <h1 class="fs-5 mt-3 fw-semibold"
+                            data-en="Fahim Mobile & Electronics"
+                            data-bn="ফাহিম মোবাইল এন্ড ইলেকট্রনিক">ফাহিম মোবাইল এন্ড ইলেকট্রনিক</h1>
+                        <h5 class="fs-6"
+                            data-en="Our Services:"
+                            data-bn="আমাদের সেবা সমূহ:">আমাদের সেবা সমূহ:</h5>
+                        <div style="width: auto; height: 2px; background-color: #0d1152; margin-bottom: 2px;"></div>
+                        <ul class="list-group list-group-flush mb-4">
+                            <li class="list-group-item"
+                                data-en="Charger, Headphone, Power Bank and all accessories"
+                                data-bn="চার্জার, হেডফোন, পাওয়ার ব্যাংকসহ সকল এক্সেসরিজ">চার্জার, হেডফোন, পাওয়ার ব্যাংকসহ সকল এক্সেসরিজ</li>
+                            <li class="list-group-item"
+                                data-en="Electronic device sales"
+                                data-bn="ইলেকট্রনিক যন্ত্রাংশ বিক্রয়">ইলেকট্রনিক যন্ত্রাংশ বিক্রয়</li>
+                            <li class="list-group-item"
+                                data-en="Fast and reliable customer support"
+                                data-bn="দ্রুত ও নির্ভরযোগ্য কাস্টমার সাপোর্ট">দ্রুত ও নির্ভরযোগ্য কাস্টমার সাপোর্ট</li>
+                        </ul>
+                        <div class="d-flex justify-content-center align-items-center">
+                            <a class="text-white text-decoration-none w-100" href="fahim_elc.html">
+                                <button class="btn btn-primary w-100 btn-animate"
+                                    data-en="Visit Store"
+                                    data-bn="দোকানে যান">দোকানে যান</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          
+        </div>
+    </section>
+    
+    <!-- ক্লায়েন্ট সেকশন ২ (গার্মেন্টস ও বস্ত্রালয়) -->
+    <!-- উদাহরণ: গার্মেন্টস ও বস্ত্রালয় সেকশন -->
+    <section class="container mt-4">
+        <div class="row">
+            <div class="col-md-12">
+                <h2 style="color: var(--primary-green);" class="text-center fw-bold " 
+                    data-en="Our Garments & Clothing Store"
+                    data-bn="আমাদের গার্মেন্টস ও বস্ত্রালয়">আমাদের গার্মেন্টস ও বস্ত্রালয়</h2>
+                <p class="text-center"
+                    data-en="Find all types of clothing in our store—men's, women's, kids', traditional, and more!"
+                    data-bn="আমাদের দোকানে পাবেন সকল ধরনের জামা কাপড়—পুরুষ, মহিলা, শিশু, ঐতিহ্যবাহী ও আরও অনেক কিছু!">
+                    আমাদের দোকানে পাবেন সকল ধরনের জামা কাপড়—পুরুষ, মহিলা, শিশু, ঐতিহ্যবাহী ও আরও অনেক কিছু!
+                </p>
+            </div>
+        </div>
+        <div class="row g-3">
+            <div class="col-md-3 col-6">
+                <div class="card">
+                    <div style="font-size: 13px;" class="border border-2 p-3">
+                        <img class="text-center align-items-center w-100" src="image/watch.jpg"
+                            alt="গার্মেন্টস স্টোর">
+                        <h1 class="fs-5 mt-3 fw-semibold"
+                            data-en="Fashion Garments"
+                            data-bn="ফ্যাশন গার্মেন্টস">ফ্যাশন গার্মেন্টস</h1>
+                        <h5 class="fs-6"
+                            data-en="Available Products:"
+                            data-bn="যে সকল পণ্য পাবেন:">যে সকল পণ্য পাবেন:</h5>
+                        <div style="width: auto; height: 2px; background-color: #0d1152; margin-bottom: 2px;"></div>
+                        <ul class="list-group list-group-flush mb-4">
+                            <li class="list-group-item"
+                                data-en="Men's Shirts, Pants, T-Shirts"
+                                data-bn="পুরুষদের শার্ট, প্যান্ট, টি-শার্ট">পুরুষদের শার্ট, প্যান্ট, টি-শার্ট</li>
+                            <li class="list-group-item"
+                                data-en="Women's Saree, Salwar Kameez, Tops"
+                                data-bn="মহিলাদের শাড়ি, সালোয়ার কামিজ, টপস">মহিলাদের শাড়ি, সালোয়ার কামিজ, টপস</li>
+                            <li class="list-group-item"
+                                data-en="Kids' Dresses, School Uniforms"
+                                data-bn="শিশুদের ড্রেস, স্কুল ইউনিফর্ম">শিশুদের ড্রেস, স্কুল ইউনিফর্ম</li>
+                            <li class="list-group-item"
+                                data-en="Traditional & Ethnic Wear"
+                                data-bn="ঐতিহ্যবাহী ও জাতীয় পোশাক">ঐতিহ্যবাহী ও জাতীয় পোশাক</li>
+                            <li class="list-group-item"
+                                data-en="Winter Collection: Sweater, Jacket"
+                                data-bn="শীতকালীন সংগ্রহ: সোয়েটার, জ্যাকেট">শীতকালীন সংগ্রহ: সোয়েটার, জ্যাকেট</li>
+                        </ul>
+                        <div class="d-flex justify-content-center align-items-center">
+                            <a class="text-white text-decoration-none w-100" href="#">
+                                <button class="btn btn-primary w-100 btn-animate"
+                                    data-en="Visit Store"
+                                    data-bn="দোকানে যান">দোকানে যান</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- আরও গার্মেন্টস স্টোর চাইলে নিচে কপি করে নতুন তথ্য দিন এবং data-en/data-bn যোগ করুন -->
+        </div>
+    </section>
+<!-- ====== পুরনো মোটরসাইকেল শোরুম সেকশন ====== -->
+<section class="container mt-5" id="showroom">
+  <div class="row">
+    <div class="col-md-12 text-center">
+      <h2 class="fw-bold text-uppercase text-primary mb-2"
+          data-en="Our Motorcycle Showroom"
+          data-bn="আমাদের মোটরসাইকেল শোরুম">
+        আমাদের মোটরসাইকেল শোরুম
+      </h2>
+      <p class="text-muted" data-en="Explore the best collection of reconditioned and used bikes at affordable prices."
+         data-bn="সাশ্রয়ী মূল্যে রিকন্ডিশন ও পুরনো মোটরসাইকেলের সেরা সংগ্রহ দেখুন।">
+         সাশ্রয়ী মূল্যে রিকন্ডিশন ও পুরনো মোটরসাইকেলের সেরা সংগ্রহ দেখুন।
+      </p>
+    </div>
+  </div>
+<div class="row g-3">
+  <div class="col-md-3 col-6">
+    <div class="card">
+      <div style="font-size: 13px;" class="border border-2 p-3">
+        <img class="text-center align-items-center w-100" src="image/bike-showroom.jpg" alt="মোটরসাইকেল শোরুম">
+        
+        <h1 class="fs-5 mt-3 fw-semibold"
+            data-en="Desher Motors Showroom"
+            data-bn="দেশের মোটরস শোরুম">দেশের মোটরস শোরুম</h1>
+
+        <h5 class="fs-6"
+            data-en="Why Choose Us:"
+            data-bn="আমাদের বৈশিষ্ট্য:">আমাদের বৈশিষ্ট্য:</h5>
+
+        <div style="width: auto; height: 2px; background-color: #0d1152; margin-bottom: 2px;"></div>
+
+        <ul class="list-group list-group-flush mb-4">
+          <li class="list-group-item"
+              data-en="All bikes are registered and legally verified"
+              data-bn="সব বাইক বৈধ ও নিবন্ধিত">সব বাইক বৈধ ও নিবন্ধিত</li>
+
+          <li class="list-group-item"
+              data-en="Each motorcycle is tested for good condition"
+              data-bn="প্রতিটি মোটরসাইকেল ভালো অবস্থায় পরীক্ষা করা হয়">প্রতিটি মোটরসাইকেল ভালো অবস্থায় পরীক্ষা করা হয়</li>
+
+          <li class="list-group-item"
+              data-en="Affordable prices with no hidden costs"
+              data-bn="সাশ্রয়ী দাম, কোনো গোপন খরচ নেই">সাশ্রয়ী দাম, কোনো গোপন খরচ নেই</li>
+
+          <li class="list-group-item"
+              data-en="Free test ride and service warranty available"
+              data-bn="বিনামূল্যে টেস্ট রাইড ও সার্ভিস ওয়ারেন্টি সুবিধা">বিনামূল্যে টেস্ট রাইড ও সার্ভিস ওয়ারেন্টি সুবিধা</li>
+
+          <li class="list-group-item"
+              data-en="Trusted by thousands of happy riders"
+              data-bn="হাজারো সন্তুষ্ট রাইডারের বিশ্বস্ত প্রতিষ্ঠান">হাজারো সন্তুষ্ট রাইডারের বিশ্বস্ত প্রতিষ্ঠান</li>
+        </ul>
+
+        <div class="d-flex justify-content-center align-items-center">
+          <a class="text-white text-decoration-none w-100" href="honda/index.html">
+            <button class="btn btn-primary w-100 btn-animate"
+                data-en="Visit Showroom"
+                data-bn="শোরুমে যান">শোরুমে যান</button>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+</section>
+
+
+    <button id="lang-toggle" style="position:fixed;top:10px;right:10px;z-index:10000;"
+        class="btn btn-secondary btn-sm position-fixed top-0 end-0">English</button>
+
+        <!-- ====== Footer Section ====== -->
+<footer class="footer-bg text-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Logo & About -->
+      <div class="col-lg-4 col-md-6">
+        <h4 class="fw-bold text-uppercase mb-3">
+            <a href="index.html">
+                            <img src="image/deshr dk -3-01.png" class="w-50" alt="">
+
+            </a>
+          <!-- <span class="text-warning">Desher</span> Dokan -->
+        </h4>
+        <p class="text-dark  text-muted small">
+          Desher Dokan – আপনার বিশ্বস্ত অনলাইন ইলেকট্রনিক শপ। আমরা সেরা মানের
+          প্রোডাক্ট সরবরাহ করি সাশ্রয়ী মূল্যে, ঘরে বসেই অর্ডার করুন।
+        </p>
+        <div class="mt-3 icon">
+          <a href="#" class="text-light me-3"><i class="bi bi-facebook fs-5"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-instagram fs-5"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-twitter fs-5"></i></a>
+          <a href="#" class="text-light"><i class="bi bi-youtube fs-5"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="fw-bold mb-3 text-success">Quick Links</h5>
+        <ul class="list-unstyled small">
+          <li><a href="#hero" class="text-muted text-decoration-none d-block mb-2">Home</a></li>
+          <li><a href="#about" class="text-muted text-decoration-none d-block mb-2">About Us</a></li>
+          <li><a href="#product" class="text-muted text-decoration-none d-block mb-2">Products</a></li>
+          <li><a href="#contact" class="text-muted text-decoration-none d-block">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Support -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-3 text-success">Customer Support</h5>
+        <ul class="list-unstyled small">
+          <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Privacy Policy</a></li>
+          <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Terms & Conditions</a></li>
+          <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Return Policy</a></li>
+          <li><a href="#" class="text-muted text-decoration-none d-block">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-3 text-success">Contact Info</h5>
+        <p class="small text-muted mb-1"><i class="bi bi-geo-alt text-success me-2"></i>Dinajpur, Bangladesh</p>
+        <p class="small text-muted mb-1"><i class="bi bi-envelope text-success me-2"></i>support@desherdokan.com</p>
+        <p class="small text-muted"><i class="bi bi-telephone text-success me-2"></i>+880 1780-123456</p>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary mt-4">
+
+    <div class="text-center small text-dark">
+                 <small class="">Developed by <span class="text-success fw-bold me-4">Desher_Dokan Team</span> </small>
+                <small>&copy; Copyright by <span class="text-success fw-bold">Desher_Dokan</span></small>
+      | All Rights Reserved.
+    </div>
+  </div>
+</footer>
+<!-- ====== End Footer ====== -->
+
+    <script src="script.js"></script>
+    <script src="lib/bootstrap-5.3.3-dist/js/bootstrap.min.js"></script>
+</body>
+</html>

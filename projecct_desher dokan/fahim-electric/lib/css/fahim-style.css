@@ -1,0 +1,331 @@
+
+    /* Add to style.css */
+    .store-header {
+        background: #e8e8e8;
+        border-bottom: 1px solid #e0e0e0;
+        padding: 16px 0 8px 0;
+    }
+
+    .store-header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .header-left {
+        display: flex;
+        align-items: center;
+    }
+
+    .store-name {
+        font-size: 1.7rem;
+        font-weight: bold;
+        margin-left: 10px;
+        color: #222;
+    }
+
+    .header-right nav a {
+        margin-left: 24px;
+        text-decoration: none;
+        color: #007bff;
+        font-weight: 500;
+        transition: color 0.2s;
+    }
+
+    .header-right nav a:hover {
+        color: #0056b3;
+    }
+
+    .tagline {
+        text-align: center;
+        font-size: 1rem;
+        color: #555;
+        margin-top: 6px;
+        margin-bottom: 0;
+    }
+
+    /* .search-bar {
+        display: flex;
+        align-items: center;
+        border: 1px solid #007bff;
+        border-radius: 4px;
+        overflow: hidden;
+    }
+
+    .search-bar input {
+        border: none;
+        padding: 8px 12px;
+        outline: none;
+        flex: 1;
+    }
+
+    .search-bar button {
+        background: #007bff;
+        border: none;
+        color: white;
+        padding: 8px 12px;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+
+    .search-bar button:hover {
+        background: #0056b3;
+    } */
+     .search-bar input{
+     transition: all .3s;
+        
+     }
+ 
+.search-bar button{
+    transition: all .3s;
+}
+.search-bar input:hover{
+    border: 1px solid #007bff;
+    border-radius: 5px;
+}
+.search-bar button:hover{
+     background: #0056b3;
+}
+
+.responsive-search{
+ display: none;
+    position: sticky;
+    top: 12%;
+    width: 95%;
+ 
+    transition: all .3s;
+z-index: 999;
+ 
+}
+.responsive-search.active{
+    display: block !important;
+ 
+}
+    .menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    .offcanvas-menu {
+        display: none;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 250px;
+        height: 100%;
+        background: white;
+        box-shadow: -2px 0 5px rgba(0, 0, 0, 0.3);
+        padding: 16px;
+        z-index: 1000;
+        transition: all .3s;
+    }
+
+.offcanvas-menu.active{
+    display: block;
+    transition: all .3s;
+}
+    .offcanvas-menu button {
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+        margin-bottom: 16px;
+    }
+
+    .offcanvas-menu nav a {
+        display: block;
+        padding: 8px 0;
+        text-decoration: none;
+        color: #007bff;
+        transition: color 0.2s;
+    }
+
+    .offcanvas-menu nav a:hover {
+        color: #0056b3;
+    }
+
+    @media (max-width: 768px) {
+        .header-right.desktop-nav {
+            display: none;
+        }
+
+        .menu-btn {
+            display: block;
+        }
+    }
+    /* Add to style.css or inside <style> */
+.search-bar {
+ 
+    margin-left: 30px;
+
+}
+.search-bar input {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+.search-bar button {
+    padding: 6px 10px;
+    border: 1px solid #007bff;
+    background: #007bff;
+    color: #fff;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    border-left: none;
+}
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #007bff;
+    margin-left: 16px;
+    cursor: pointer;
+}
+.offcanvas-menu {
+    position: fixed;
+    top: 0; right: -250px;
+    width: 250px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -2px 0 8px rgba(0,0,0,0.1);
+    transition: right 0.3s;
+    z-index: 9999;
+    padding: 24px 16px;
+}
+.offcanvas-menu nav a {
+    display: block;
+    margin: 18px 0;
+    color: #007bff;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #222;
+    position: absolute;
+    top: 12px; right: 16px;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+    .desktop-nav {
+        display: none;
+    }
+    .search-bar {
+        flex: 1;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+    .menu-btn {
+        display: block;
+    }
+}
+/* Loader styles */
+#loader-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+    transition: opacity 0.5s;
+}
+.loader-content {
+    text-align: center;
+}
+.loader-icon {
+    font-size: 3rem;
+    color: #007bff;
+    animation: flash 1s infinite;
+}
+@keyframes flash {
+    0%, 100% { color: #007bff; }
+    50% { color: #ffd700; }
+}
+.loader-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 12px 0 4px 0;
+    color: #222;
+}
+.loader-text {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 18px;
+}
+.loader-spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #007bff;
+    border-top: 4px solid #ffd700;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+/* Product card extra styles */
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+.badge.bg-success {
+    font-size: 0.95rem;
+    padding: 6px 12px;
+}
+
+/*--------------------------------------------------------------
+# Portfolio Section
+--------------------------------------------------------------*/
+.filter .filters {
+  padding: 0;
+  margin: 0 auto 20px auto;
+  list-style: none;
+  text-align: center;
+}
+
+.filter .filters li {
+  cursor: pointer;
+  display: inline-block;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0 10px;
+  line-height: 1;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+.filter .filters li:hover,
+.portfolio .portfolio-filters li.filter-active {
+  color: white;
+}
+
+.filter .filtersli:first-child {
+  margin-left: 0;
+}
+
+.filter .filters li:last-child {
+  margin-right: 0;
+}
+
+@media (max-width: 575px) {
+.filter .filters li {
+    font-size: 14px;
+    margin: 5px 5px;
+  }
+}
